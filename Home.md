@@ -20,11 +20,4 @@ Explicación breve (máx. 5 minutos) del trabajo realizado, la metodología segu
 Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación de los modelos:  
 👉 [**Notebook del Proyecto – Etapa 1**](./Proyecto_ODS_Notebook.ipynb)  
 
----
-
-## 📊 Datos de prueba con etiquetas asignadas  
-Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:  
-👉 [**Predicciones del modelo (Excel)**](./predicciones_finales.xlsx)  
-
----
 
