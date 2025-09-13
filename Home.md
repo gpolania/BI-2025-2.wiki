@@ -1,1 +1,30 @@
-Welcome to the BI-2025-2 wiki!
+#  Proyecto ODS – Etapa 1  
+
+Este repositorio contiene los entregables correspondientes a la primera etapa del proyecto, donde se desarrollaron modelos de analítica de texto para clasificar opiniones ciudadanas en relación con los **ODS 1 (Pobreza), ODS 3 (Salud y bienestar) y ODS 4 (Educación de calidad)**.  
+
+---
+
+## 📄 Informe  
+El documento final con la descripción del proceso, resultados y conclusiones:  
+👉 [**Informe del Proyecto – Etapa 1 (PDF)**](./Informe_ODS.pdf)  
+
+---
+
+## 🎥 Video de presentación  
+Explicación breve (máx. 5 minutos) del trabajo realizado, la metodología seguida y los principales resultados:  
+👉 [**Video del Proyecto – Etapa 1**](https://link.al.video)  
+
+---
+
+## 💻 Notebook con el código  
+Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación de los modelos:  
+👉 [**Notebook del Proyecto – Etapa 1**](./Proyecto_ODS_Notebook.ipynb)  
+
+---
+
+## 📊 Datos de prueba con etiquetas asignadas  
+Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:  
+👉 [**Predicciones del modelo (Excel)**](./predicciones_finales.xlsx)  
+
+---
+
