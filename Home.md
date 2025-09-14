@@ -11,7 +11,7 @@ El documento final con la descripción del proceso, resultados y conclusiones:
 ---
 
 ## 🎥 Video de presentación  
-Explicación breve (máx. 5 minutos) del trabajo realizado, la metodología seguida y los principales resultados:  
+Explicación breve del trabajo realizado, la metodología seguida y los principales resultados:  
 👉 [**Video del Proyecto – Etapa 1**](https://link.al.video)  
 
 ---
@@ -20,4 +20,8 @@ Explicación breve (máx. 5 minutos) del trabajo realizado, la metodología segu
 Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación de los modelos:  
 👉 [**Notebook del Proyecto – Etapa 1**](./Proyecto_ODS_Notebook.ipynb)  
 
+---
 
+## 📊 Datos de prueba con etiquetas asignadas  
+Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:  
+👉 [**Predicciones del modelo (Excel)**](./predicciones_finales.xlsx)  
