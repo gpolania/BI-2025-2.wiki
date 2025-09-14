@@ -18,7 +18,7 @@ Explicación breve del trabajo realizado, la metodología seguida y los principa
 
 ## 💻 Notebook con el código  
 Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación de los modelos:  
-👉 [**Notebook del Proyecto – Etapa 1**](./Proyecto_ODS_Notebook.ipynb)  
+👉 [**Notebook del Proyecto – Etapa 1**](https://github.com/gpolania/BI-2025-2/blob/main/Final_BI_Proyecto.ipynb)  
 
 ---
 
