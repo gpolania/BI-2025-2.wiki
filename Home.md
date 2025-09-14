@@ -6,7 +6,7 @@ Este repositorio contiene los entregables correspondientes a la primera etapa de
 
 ## 📄 Informe  
 El documento final con la descripción del proceso, resultados y conclusiones:  
-👉 [**Informe del Proyecto – Etapa 1 (PDF)**](./[Informe_ODS.pdf](https://github.com/gpolania/BI-2025-2/blob/main/Informe%20Proyecto%201%20Etapa%201%20BI.pdf))  
+👉 (./[Informe_ODS.pdf](https://github.com/gpolania/BI-2025-2/blob/main/Informe%20Proyecto%201%20Etapa%201%20BI.pdf))  
 
 ---
 
