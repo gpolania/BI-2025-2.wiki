@@ -24,4 +24,4 @@ Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación d
 
 ## 📊 Datos de prueba con etiquetas asignadas  
 Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:  
-👉 [**Predicciones del modelo (Excel)**](./predicciones_finales.xlsx)  
+👉 [[**Predicciones del modelo (Excel)**](./predicciones_finales.xlsx) ](https://github.com/gpolania/BI-2025-2/blob/main/predicciones_nb.csv) 
