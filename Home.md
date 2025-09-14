@@ -12,7 +12,7 @@ El documento final con la descripción del proceso, resultados y conclusiones:
 
 ## 🎥 Video de presentación  
 Explicación breve del trabajo realizado, la metodología seguida y los principales resultados:  
-👉 [**Video del Proyecto – Etapa 1**](https://link.al.video)  
+👉 [**Video del Proyecto – Etapa 1**](https://github.com/gpolania/BI-2025-2/blob/main/proy%20BI%20entrega%201%20video.pptx)  
 
 ---
 
