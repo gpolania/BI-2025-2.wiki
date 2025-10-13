@@ -25,3 +25,21 @@ Notebook en Jupyter/Colab con el preprocesamiento, construcción y evaluación d
 ## 📊 Datos de prueba con etiquetas asignadas  
 Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:  
 👉 (./[predicciones](https://github.com/gpolania/BI-2025-2/blob/main/predicciones_nb.csv))
+
+#  Proyecto ODS – Etapa 2
+
+## 📄 Informe  
+El documento final con la descripción del proceso, resultados y conclusiones:  
+👉 
+
+## 🎥 Video de presentación  
+Descripción y visualización en la aplicación de los resultados del modelo analítico
+  
+👉 
+
+## 📊 Datos de prueba con etiquetas asignadas  
+Conjunto de datos resultado de la fase de entendimiento y preparación de los datos 
+👉 (./[dataset final](https://github.com/gpolania/BI-2025-2/blob/main/Etapa2/dataset_balanceado.csv))
+
+
+
