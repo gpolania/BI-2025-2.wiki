@@ -34,8 +34,8 @@ El documento final con la descripción del proceso, resultados y conclusiones:
 
 ## 🎥 Video de presentación  
 Descripción y visualización en la aplicación de los resultados del modelo analítico
-  
-👉 
+
+ 👉 [**Video del Proyecto – Etapa 2**](https://www.youtube.com/watch?v=WZiPtoj7tE0&feature=youtu.be)
 
 ## 📊 Datos de prueba con etiquetas asignadas  
 Conjunto de datos resultado de la fase de entendimiento y preparación de los datos 
