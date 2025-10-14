@@ -30,8 +30,7 @@ Archivo de prueba en Excel con la etiqueta generada por el modelo seleccionado:
 
 ## 📄 Informe  
 El documento final con la descripción del proceso, resultados y conclusiones:  
-👉 
-
+👉 [Informe Proyecto 1 Etapa 2 BI.pdf](https://github.com/user-attachments/files/22894710/Informe.Proyecto.1.Etapa.2.BI.pdf)
 ## 🎥 Video de presentación  
 Descripción y visualización en la aplicación de los resultados del modelo analítico
 
